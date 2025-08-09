@@ -1,0 +1,76 @@
+
+.activity-page {
+    height: 100%;
+    width: 100%;
+    padding: 2%;
+}
+
+.active-page{
+    width: 100%;
+    height: 100%;
+    border: 1px solid gray;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar{
+    height: 10%;
+    min-width: 100%;
+    max-width: 100%;
+    background-color: rgba(219, 219, 219, 0.927);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.activity-content{
+    height: 90%;
+    min-width: 100%;
+    max-width: 100%;
+}
+
+
+.progress{
+    width: 78%;
+    height: 70%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+
+.ProgressContainer{
+    display: flex;
+    width: 98%;
+    align-items: center;
+    height: 100%;
+}
+
+.ProgressContainer div{
+    width: 33.33%;
+    height: 24%;
+    background-color: rgba(128, 128, 128, 0.212);
+}
+
+
+.progressIndicator{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+}
+
+.progressIndicator div{
+    width: 35px;
+    height: 35px;
+    background-color: rgb(47, 226, 47);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 600;
+}
